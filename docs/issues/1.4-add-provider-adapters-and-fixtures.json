@@ -1,0 +1,18 @@
+{
+  "rank": "1.4",
+  "title": "Add provider adapters and fixtures",
+  "context": "Gemini, ChatGPT, Copilot, Claude, and DeepSeek each need a small adapter.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add per-host adapters and saved HTML fixtures.",
+    "expected_outcome": "Each provider has a tested adapter and docs entry.",
+    "acceptance_criteria": [
+      "Each adapter is isolated in its own file",
+      "fixtures cover at least one conversation turn"
+    ]
+  },
+  "attempts": []
+}

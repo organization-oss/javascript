@@ -1,0 +1,19 @@
+{
+  "rank": "1.1",
+  "title": "Mirror the TypeScript helper surface",
+  "context": "The JavaScript package should expose the same helpers as the TypeScript package.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement dom, text, and toast helpers in plain ESM.",
+    "expected_outcome": "JavaScript exports one, all, formatCount, and toast with parity tests.",
+    "acceptance_criteria": [
+      "Exports match TypeScript names",
+      "formatCount test passes",
+      "no TypeScript build files are committed"
+    ]
+  },
+  "attempts": []
+}

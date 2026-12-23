@@ -1,0 +1,19 @@
+{
+  "rank": "1.3",
+  "title": "Build the generic chat reader core",
+  "context": "A reusable reader should extract displayed AI chats by hostname.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Add provider registry, generic fallback, and formatter.",
+    "expected_outcome": "readChat and formatChat support txt, md, and json output.",
+    "acceptance_criteria": [
+      "Unknown hosts use generic fallback",
+      "formats are tested with fixtures",
+      "extraction stays local"
+    ]
+  },
+  "attempts": []
+}

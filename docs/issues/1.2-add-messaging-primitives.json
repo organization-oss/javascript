@@ -1,0 +1,19 @@
+{
+  "rank": "1.2",
+  "title": "Add messaging primitives",
+  "context": "Browser shortcuts need thin WhatsApp, Twitch, and Kick read/send primitives.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Implement getActiveChat, readLastMessages, and sendMessage per platform.",
+    "expected_outcome": "Shortcuts can read and send chat messages without a bot loop.",
+    "acceptance_criteria": [
+      "Adapters isolate site selectors",
+      "no credentials or loops are added",
+      "docs describe volatile selectors"
+    ]
+  },
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Document browser package and privacy boundaries",
+  "context": "The package has no build step and must not upload chat data.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Document usage, messaging, chat reader, and tests.",
+    "expected_outcome": "A consumer knows how to import helpers and what the package never does.",
+    "acceptance_criteria": [
+      "Docs cover exports and privacy limits",
+      "README links TypeScript sibling"
+    ]
+  },
+  "attempts": []
+}

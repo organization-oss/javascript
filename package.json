@@ -1,0 +1,19 @@
+{
+  "name": "@gardusi-gustavo/js",
+  "version": "0.1.0",
+  "description": "Gardusi Gustavo plain ESM helpers (TypeScript mirror + browser utilities)",
+  "type": "module",
+  "private": false,
+  "files": ["src"],
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./messaging/*": "./src/messaging/*.js",
+    "./chat-reader": "./src/chat-reader/index.js"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test src/test/*.test.js",
+    "ci": "npm test"
+  }
+}
